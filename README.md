@@ -1,10 +1,4 @@
-## Learning Progress
 
-- [x] Created my GitHub account
-- [x] Created my first repository
-- [x] Created my first README
-- [ ] Started learning Python
-- [ ] Built my first programming project
 
 # My Learning Journey 🚀
 
