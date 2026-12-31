@@ -23,4 +23,4 @@ To build useful technology, solve real-world problems and contribute to humanity
 
 Learning from the basics, one step at a time.
 
-**InshaAllah, I will keep learning and building.**
+*InshaAllah, I will keep learning and building.*
